@@ -30,6 +30,8 @@ Core Concepts:
 # print("Hello, \"Sujal\"") 
 # \ - represents as an esc character 
 
-age = 20
-print(f"Hello sujal, {age}")
+name2 = input("Enter your name2 ? ")
+name2 = name2.strip()
+print(f"Hello, {name2}")
 # f - it tells the python that it's a special string
+# strip() - Removes the white space from the string

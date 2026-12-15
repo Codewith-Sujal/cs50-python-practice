@@ -1,43 +1,45 @@
 # 🐍 CS50's Introduction to Programming with Python
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Language-Python-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Language-Python-blue?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Course-Harvard%20CS50-red?style=for-the-badge](https://img.shields.io/badge/Course-Harvard%20CS50-red?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Status-Learning%20in%20Progress-orange?style=for-the-badge](https://img.shields.io/badge/Status-Learning%20in%20Progress-orange?style=for-the-badge)" /> \</p>
+![Python](https://img.shields.io/badge/Language-Python-blue?style=for-the-badge&logo=python&logoColor=white)
+![Harvard CS50](https://img.shields.io/badge/Course-Harvard%20CS50-red?style=for-the-badge)
+![Learning](https://img.shields.io/badge/Status-Learning%20in%20Progress-orange?style=for-the-badge)
 
-> **Learning Python, one line of code at a time!** 🚀
+> 💡 **Learning Python, one line of code at a time!** 🚀
 
-Welcome to my Python learning journey through [**CS50's Introduction to Programming with Python**](https://cs50.harvard.edu/python/) by Harvard University.
+Welcome to my Python learning journey through **[CS50's Introduction to Programming with Python](https://cs50.harvard.edu/python/)** by Harvard University.
 
-This repository contains my lecture code-alongs, hands-on exercises, experiments, practice problems, and notes as I explore Python programming and strengthen my problem-solving skills.
+This repository is where I document my learning journey, including lecture code-alongs, hands-on exercises, practice problems, experiments, and notes as I build my Python programming skills.
 
 ## 📂 What's Inside?
 
-- 📚 **Lecture Codes** – Programs written while following CS50 lectures.
-- 💻 **Practice Problems** – Hands-on coding exercises.
-- 🧠 **Learning Notes** – Important concepts, observations, and useful tricks.
-- ⚡ **Experiments** – Small programs to test and understand Python concepts.
+| Folder / Section | Description |
+|---|---|
+| 📚 Lecture Codes | Programs written while following CS50 lectures |
+| 💻 Practice Problems | Hands-on coding exercises |
+| 🧠 Learning Notes | Important concepts and useful tricks |
+| ⚡ Experiments | Small programs to explore Python |
 
 ## 🛠️ How to Run Python Files
 
-Want to run any Python program? Follow these simple steps:
+Running a Python file is simple!
 
-**1. Open your terminal**
+**Step 1:** Open your terminal in the project folder.
 
-Navigate to the folder containing your Python file.
-
-**2. Run the Python file**
+**Step 2:** Execute your Python file:
 
 ```bash
 python filename.py
 ```
 
-Replace `filename.py` with your actual file name.
+Replace `filename.py` with the name of your Python file.
 
-**💡 Terminal Shortcut:**
+**⚡ Pro Tip – Save Time with Tab Completion**
 
-If your file name is long, just type the first 2–3 characters and press `Tab`. The terminal will automatically complete the filename (if there's a unique match).
+If your filename is long, type the first 2–3 characters and press `Tab`. Your terminal will automatically complete the filename (if there's a unique match).
 
-## 🐍 Enter Python Interactive Mode
+## 🐍 Python Interactive Mode
 
-Want to experiment with Python without creating a file?
+Want to experiment without creating a Python file?
 
 Simply type:
 
@@ -45,9 +47,9 @@ Simply type:
 python
 ```
 
-This opens the Python interpreter, where you can execute commands directly.
+Now you're inside the Python interpreter and can execute Python commands directly.
 
-Example:
+**Example:**
 
 ```python
 >>> print("Hello, CS50!")
@@ -63,15 +65,15 @@ To exit the interpreter:
 exit()
 ```
 
-## 🎯 My Learning Goals
+## 🎯 Learning Goals
 
-- Build a strong foundation in Python.
-- Understand programming logic and problem-solving.
-- Practice writing clean and efficient code.
-- Explore Python libraries and real-world applications.
-- Apply the concepts through mini-projects.
+- Build a strong foundation in Python programming.
+- Improve logical thinking and problem-solving skills.
+- Understand core programming concepts.
+- Write clean, readable, and efficient code.
+- Apply theoretical knowledge through practical exercises.
 
-## 📈 Progress Tracker
+## 📈 CS50 Python Progress
 
 - [ ] Week 0 – Functions, Variables
 - [ ] Week 1 – Conditionals
@@ -85,16 +87,20 @@ exit()
 - [ ] Week 9 – Et Cetera
 - [ ] Final Project
 
-## 🌱 A Little Reminder
+*I'll keep updating this checklist as I progress through the course.*
 
-> Every expert was once a beginner. Every line of code is a step forward.
+## 🌱 The Journey
 
-This repository is more than just code — it's a record of my learning, mistakes, experiments, and progress as a developer.
+> "The best way to learn programming is by writing code, making mistakes, and trying again."
 
-**Let's keep coding, learning, and building! 💻🔥**
+This repository is not just about completing a course. It's about documenting my progress, learning from mistakes, and becoming a better developer every day.
+
+⭐ **Feel free to explore the repository, learn along, and share your feedback!**
+
+### 🔗 Repository
+
+[**cs50-python-practice – GitHub**](https://github.com/Codewith-Sujal/cs50-python-practice)
 
 ---
 
-⭐ If you're also learning Python, feel free to explore, learn, and practice along with me.
-
-**Happy Coding! 🐍**
+**Happy Coding! 🐍💻**

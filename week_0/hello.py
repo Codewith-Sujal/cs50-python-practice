@@ -37,9 +37,9 @@ Core Concepts:
 # name2 = name2.capitalize()
 # print("capitalize method = ",name2)
 
-name3 = input("Enter your first and last name : ")
-first,last  = name3.split(" ")
-print("Hello",first)
+# name3 = input("Enter your first and last name : ")
+# first,last  = name3.split(" ")
+# print("Hello",first)
 
 
 # f - it tells the python that it's a special string

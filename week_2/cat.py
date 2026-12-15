@@ -3,7 +3,7 @@
 #     print("meow")
 #     i = i-1
 
-# in increment way 
+# in increment 
 
 i = 0
 while i<3:

@@ -1,9 +1,9 @@
 def main():
     a = int(input("What's a : "))
     if is_even(a):
-        print("Even")
+        print("Given number is Even")
     else:
-        print("Odd")
+        print("Given number is Odd")
 
 def is_even(n):
     if n%2==0:

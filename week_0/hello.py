@@ -31,7 +31,14 @@ Core Concepts:
 # \ - represents as an esc character 
 
 name2 = input("Enter your name2 ? ")
-name2 = name2.strip()
+name2 = name2.strip().title() 
 print(f"Hello, {name2}")
+
+name2 = name2.capitalize()
+print("capitalize method = ",name2)
+
+
 # f - it tells the python that it's a special string
 # strip() - Removes the white space from the string
+# title() - is a method that can be used with strings (the str data type) to perform title-based capitalization 
+# capitalize() - It capitalizes the first letter of every word 

@@ -1,0 +1,7 @@
+a = int(input("What's a : "))
+
+if a%2==0:
+    print("Even")
+
+else:
+    print("Odd")

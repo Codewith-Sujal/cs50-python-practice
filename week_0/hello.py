@@ -18,11 +18,18 @@ Core Concepts:
 # --- 2. Using Variables & User Input ---
 # input() is a function that prompts the user and returns their typed text as a string.
 # The '=' operator assigns that returned value into the 'name' variable.
-name = input("What's Your name? ")
+#name = input("What's Your name? ")
 
 # String concatenation (+): Joins strings together into a single argument.
 # Note: You must include spaces manually (e.g., "Welcome! ").
-print("Welcome! " + name)
+#print("Welcome! " + name)
 
 # Multiple arguments (,): Passes separate values to print(), which automatically adds a space between them.
-print("Hello,", name)
+#print("Hello,", name)
+
+# print("Hello, \"Sujal\"") 
+# \ - represents as an esc character 
+
+age = 20
+print(f"Hello sujal, {age}")
+# f - it tells the python that it's a special string

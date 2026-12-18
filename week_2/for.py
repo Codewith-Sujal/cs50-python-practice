@@ -17,11 +17,12 @@
 # print("meow\n" * 3, end="") #we use end="" to remove the last line space from the code
 # it's looking like messy so best way is to use the loop.
 
-number = int(input("Enter no. of times meow : "))
-if number<0:
-    print("invalid number")
-for i in range(number):
-    print("meow")
+
+
+# number = int(input("Enter no. of times meow : "))
+
+# for i in range(number):
+#     print("meow")
 
     
 
